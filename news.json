@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T08:57:47.683630+00:00",
- "count": 60,
+ "generated_at": "2026-11-30T10:05:49.974114+00:00",
+ "count": 56,
  "tags": [
   "AI",
   "Cloud",
@@ -10,6 +10,55 @@
   "Sourcing"
  ],
  "items": [
+  {
+   "title": "Beyond the token counter: How CIOs actually plan for Agentic AI",
+   "link": "https://www.ciodive.com/spons/beyond-the-token-counter-how-cios-actually-plan-for-agentic-ai/875387/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "title": "Conversational AI’s infrastructure gap: How to keep AI agents in front of customers",
+   "link": "https://www.ciodive.com/spons/conversational-ais-infrastructure-gap-how-to-keep-ai-agents-in-front-of-c/875572/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "title": "How SAP Is Helping Accelerate India’s Growth",
+   "link": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
+   "source": "SAP News",
+   "tag": "Enterprise systems",
+   "date": "2026-11-30T05:15:00+00:00"
+  },
+  {
+   "title": "The shift to predictive CX: How AI is changing enterprise operations",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/the-shift-to-predictive-cx-how-ai-is-changing-enterprise-operations/136275257",
+   "source": "ET CIO",
+   "tag": "Enterprise systems",
+   "date": "2026-11-30T02:30:00+00:00"
+  },
+  {
+   "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+   "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "source": "TechCrunch",
+   "tag": "India",
+   "date": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+   "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+   "source": "TechCrunch",
+   "tag": "India",
+   "date": "2026-11-29T18:00:00+00:00"
+  },
+  {
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source": "TechCrunch",
+   "tag": "India",
+   "date": "2026-11-29T15:36:00+00:00"
+  },
   {
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -25,7 +74,7 @@
    "date": "2026-11-28T14:00:00+00:00"
   },
   {
-   "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+   "title": "AWS Introduces Centralized Workforce Access to IAM Roles across Accounts",
    "link": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
    "tag": "Cloud",
@@ -144,13 +193,6 @@
    "date": "2026-11-26T12:30:00+00:00"
   },
   {
-   "title": "Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell",
-   "link": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-11-26T11:00:00+00:00"
-  },
-  {
    "title": "India’s government ponders cradle to grave AI oversight",
    "link": "https://www.theregister.com/public-sector/2026/11/26/indias-government-ponders-cradle-to-grave-ai-oversight/5312275",
    "source": "The Register",
@@ -165,46 +207,11 @@
    "date": "2026-11-26T02:30:12+00:00"
   },
   {
-   "title": "FCC approves SpaceX plan to put AI data centers in space",
-   "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-11-25T20:56:44+00:00"
-  },
-  {
-   "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-   "link": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-11-25T19:54:32+00:00"
-  },
-  {
-   "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-   "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-11-25T19:44:24+00:00"
-  },
-  {
    "title": "The security of US water systems is even leakier than we thought",
    "link": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243",
    "source": "The Register",
    "tag": "Cyber",
    "date": "2026-11-25T19:40:17+00:00"
-  },
-  {
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-   "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-11-25T18:11:46+00:00"
-  },
-  {
-   "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
-   "link": "https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-11-25T17:36:51+00:00"
   },
   {
    "title": "OpenAI, Cisco debut tool that lets AI agents safely block vulnerability exploitation",
@@ -284,25 +291,11 @@
    "date": "2026-11-25T10:00:00+00:00"
   },
   {
-   "title": "Government may apply TV license fee to streaming services to fund the BBC",
-   "link": "https://www.theregister.com/offbeat/2026/11/25/government-may-apply-tv-license-fee-to-streaming-services-to-fund-the-bbc/5311928",
-   "source": "The Register",
-   "tag": "Sourcing",
-   "date": "2026-11-25T09:30:00+00:00"
-  },
-  {
    "title": "Enterprise AI needs product thinking, not more models",
    "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/enterprise-ai-needs-product-thinking-not-more-models/136146102",
    "source": "ET CIO",
    "tag": "Enterprise systems",
    "date": "2026-11-25T02:30:00+00:00"
-  },
-  {
-   "title": "AI godfather Yann LeCun torches Anthropic CEO over AI gatekeeping",
-   "link": "https://www.theregister.com/ai-and-ml/2026/11/24/ai-godfather-yann-lecun-torches-anthropic-ceo-over-ai-gatekeeping/5311986",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-11-24T20:57:08+00:00"
   },
   {
    "title": "Executives get more AI training than other workers, hurting adoption",
@@ -375,13 +368,6 @@
    "date": "2026-11-21T02:34:37+00:00"
   },
   {
-   "title": "Data centers are outpacing cybersecurity readiness",
-   "link": "https://www.ciodive.com/news/data-centers-outpace-cybersecurity-readiness/875404/",
-   "source": "CIO Dive",
-   "tag": "Cyber",
-   "date": "2026-11-20T21:06:00+00:00"
-  },
-  {
    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
    "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
    "source": "Ars Technica",
@@ -415,20 +401,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-11-20T11:15:00+00:00"
-  },
-  {
-   "title": "As Meta bets big on Muse AI agent, early safety mishaps surface",
-   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface/136010661",
-   "source": "ET CIO",
-   "tag": "AI",
-   "date": "2026-11-20T02:45:08+00:00"
-  },
-  {
-   "title": "How to tell a cyberattack from a plain old outage",
-   "link": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
-   "source": "Ars Technica",
-   "tag": "Cyber",
-   "date": "2026-11-19T11:13:01+00:00"
   }
  ]
 }
