@@ -1,15 +1,176 @@
 {
- "generated_at": "2026-12-04T02:11:40.172014+00:00",
+ "generated_at": "2026-12-05T09:23:38.169136+00:00",
  "count": 60,
  "tags": [
   "AI",
   "Cloud",
   "Cyber",
-  "Data",
   "Enterprise systems",
-  "India"
+  "India",
+  "Sourcing"
  ],
  "items": [
+  {
+   "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+   "link": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-05T05:42:00+00:00"
+  },
+  {
+   "title": "The two faces of AI liability: Errors of omission and commission",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/the-two-faces-of-ai-liability-errors-of-omission-and-commission/136469135",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-05T02:30:00+00:00"
+  },
+  {
+   "title": "Tech hiring jumped in November alongside AI skills demand",
+   "link": "https://www.ciodive.com/news/november-technology-hiring-AI-comptia/876493/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-12-04T20:59:00+00:00"
+  },
+  {
+   "title": "CISA shares advice for repelling agentic AI-fueled cyberattacks",
+   "link": "https://www.ciodive.com/news/cisa-shares-advice-for-repelling-agentic-ai-fueled-cyberattacks/876492/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-12-04T20:56:00+00:00"
+  },
+  {
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "source": "TechCrunch",
+   "tag": "India",
+   "date": "2026-12-04T20:51:06+00:00"
+  },
+  {
+   "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-04T20:46:21+00:00"
+  },
+  {
+   "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-04T18:03:45+00:00"
+  },
+  {
+   "title": "Data centers and startups face big changes with new permitting bill",
+   "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+   "source": "TechCrunch",
+   "tag": "Cloud",
+   "date": "2026-12-04T14:14:01+00:00"
+  },
+  {
+   "title": "NASA contractor's $2,000 lunar rover wheel deal could buy him ten years",
+   "link": "https://www.theregister.com/offbeat/2026/12/04/nasa-contractors-2000-lunar-rover-wheel-deal-could-buy-him-ten-years/5314576",
+   "source": "The Register",
+   "tag": "Sourcing",
+   "date": "2026-12-04T13:15:00+00:00"
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-04T13:00:00+00:00"
+  },
+  {
+   "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
+   "link": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
+   "source": "SAP News",
+   "tag": "Enterprise systems",
+   "date": "2026-12-04T12:15:00+00:00"
+  },
+  {
+   "title": "Tech Bytes: AWS unveils Greenlight to rein in agentic AI risks",
+   "link": "https://www.ciodive.com/news/tech-bytes-aws-greenlight-salesforce-openai/876345/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-12-04T12:00:00+00:00"
+  },
+  {
+   "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+   "link": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-04T10:33:00+00:00"
+  },
+  {
+   "title": "NHS England faces tax bill over IR35 failings involving 4,500 contractors",
+   "link": "https://www.theregister.com/public-sector/2026/12/04/nhs-england-faces-tax-bill-over-ir35-failings-involving-4500-contractors/5314351",
+   "source": "The Register",
+   "tag": "Sourcing",
+   "date": "2026-12-04T10:15:00+00:00"
+  },
+  {
+   "title": "Here’s how AI is hijacking the drug industry from the inside",
+   "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+   "source": "MIT Tech Review",
+   "tag": "AI",
+   "date": "2026-12-04T10:00:00+00:00"
+  },
+  {
+   "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+   "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+   "source": "MIT Tech Review",
+   "tag": "India",
+   "date": "2026-12-04T10:00:00+00:00"
+  },
+  {
+   "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-04T09:30:00+00:00"
+  },
+  {
+   "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+   "link": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+   "source": "The Register",
+   "tag": "Cloud",
+   "date": "2026-12-04T09:00:00+00:00"
+  },
+  {
+   "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+   "link": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-04T08:45:00+00:00"
+  },
+  {
+   "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+   "link": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-04T08:13:00+00:00"
+  },
+  {
+   "title": "Nutanix goes low with its own not-a-cloud server virtualization offering",
+   "link": "https://www.theregister.com/virtualization/2026/12/04/nutanix-goes-low-with-its-own-not-a-cloud-server-virtualization-offering/5314521",
+   "source": "The Register",
+   "tag": "Cloud",
+   "date": "2026-12-04T03:50:35+00:00"
+  },
+  {
+   "title": "Beyond AI pilots: Building scalable and business-ready AI solutions",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/beyond-ai-pilots-building-scalable-and-business-ready-ai-solutions/136437923",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-04T02:30:00+00:00"
+  },
+  {
+   "title": "Australian university and ad agency create a font AI can’t read",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-04T00:15:44+00:00"
+  },
   {
    "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
    "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
@@ -39,20 +200,6 @@
    "date": "2026-12-03T20:27:32+00:00"
   },
   {
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-03T19:59:55+00:00"
-  },
-  {
-   "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-   "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-03T19:02:41+00:00"
-  },
-  {
    "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
    "link": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
    "source": "The Register",
@@ -72,13 +219,6 @@
    "source": "The Register",
    "tag": "AI",
    "date": "2026-12-03T16:30:00+00:00"
-  },
-  {
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-03T16:27:49+00:00"
   },
   {
    "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
@@ -186,46 +326,11 @@
    "date": "2026-12-03T09:00:00+00:00"
   },
   {
-   "title": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-03T00:35:26+00:00"
-  },
-  {
-   "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
-   "link": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-02T21:28:00+00:00"
-  },
-  {
-   "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
-   "link": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-02T20:23:33+00:00"
-  },
-  {
-   "title": "Italy fines security firm €2M for watching the watchmen",
-   "link": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-02T19:30:00+00:00"
-  },
-  {
    "title": "The tech industry has an AI fluency problem",
    "link": "https://www.ciodive.com/news/tech-industry-ai-fluency-problem/876130/",
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-02T19:18:08+00:00"
-  },
-  {
-   "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
-   "source": "The Register",
-   "tag": "Cloud",
-   "date": "2026-12-02T18:41:14+00:00"
   },
   {
    "title": "AWS Context Goes Generally Available with Free Shared Graphs for Business Agents",
@@ -235,34 +340,6 @@
    "date": "2026-12-02T18:14:00+00:00"
   },
   {
-   "title": "You're welcome to Copilot, whether your administrator likes it or not",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/02/youre-welcome-to-copilot-whether-your-administrator-likes-it-or-not/5314006",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-02T16:03:00+00:00"
-  },
-  {
-   "title": "NHS shops around for its next data platform while keeping Palantir on board",
-   "link": "https://www.theregister.com/public-sector/2026/12/02/nhs-shops-around-for-its-next-data-platform-while-keeping-palantir-on-board/5313981",
-   "source": "The Register",
-   "tag": "Data",
-   "date": "2026-12-02T14:33:00+00:00"
-  },
-  {
-   "title": "Microsoft will now sell you Copilot without the 365 baggage",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-02T13:29:00+00:00"
-  },
-  {
-   "title": "Rival hackers put BreachForums on the wrong side of a data dump",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-02T12:43:00+00:00"
-  },
-  {
    "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
    "link": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
    "source": "SAP News",
@@ -270,95 +347,11 @@
    "date": "2026-12-02T11:15:00+00:00"
   },
   {
-   "title": "Cloudflare Open-Sources its Kitesurf Browser Engine for AI Agents",
-   "link": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-02T09:25:00+00:00"
-  },
-  {
-   "title": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
-   "link": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-02T09:00:00+00:00"
-  },
-  {
-   "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
-   "link": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893",
-   "source": "The Register",
-   "tag": "Cloud",
-   "date": "2026-12-02T01:45:10+00:00"
-  },
-  {
-   "title": "Amazon is back in the LLM race with open-weights Ergo",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-02T00:19:27+00:00"
-  },
-  {
    "title": "Anthropic doubles down on calls for federal regulation of AI",
    "link": "https://www.ciodive.com/news/anthropic-doubles-down-AI-legislation/876077/",
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-01T21:25:46+00:00"
-  },
-  {
-   "title": "Allianz builds AI workspace on AWS Quick",
-   "link": "https://www.ciodive.com/news/allianz-builds-ai-workspace-aws-quick/876067/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-01T20:54:57+00:00"
-  },
-  {
-   "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
-   "link": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-01T19:50:00+00:00"
-  },
-  {
-   "title": "Securing the enterprise with AI detection and response",
-   "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "source": "MIT Tech Review",
-   "tag": "Enterprise systems",
-   "date": "2026-12-01T13:00:00+00:00"
-  },
-  {
-   "title": "How AI Is Reshaping the SAP S/4HANA Journey",
-   "link": "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-01T12:15:00+00:00"
-  },
-  {
-   "title": "Costs could hold back AI use in risk intelligence",
-   "link": "https://www.ciodive.com/news/costs-hold-back-AI-risk-intelligence/875917/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-01T12:00:00+00:00"
-  },
-  {
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "source": "MIT Tech Review",
-   "tag": "Enterprise systems",
-   "date": "2026-12-01T12:00:00+00:00"
-  },
-  {
-   "title": "Enterprise transformation is a shared business responsibility: Industry leaders",
-   "link": "https://cio.economictimes.indiatimes.com/news/corporate-news/enterprise-transformation-is-a-shared-business-responsibility-industry-leaders/136317992",
-   "source": "ET CIO",
-   "tag": "Enterprise systems",
-   "date": "2026-12-01T11:30:00+00:00"
-  },
-  {
-   "title": "Build for the business problem, not the AI model: Mahindra Group’s Bhuwan Lodha",
-   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/build-for-the-business-problem-not-the-ai-model-mahindra-groups-bhuwan-lodha/136317995",
-   "source": "ET CIO",
-   "tag": "AI",
-   "date": "2026-12-01T11:00:00+00:00"
   },
   {
    "title": "Cyber defence must operate at machine speed without losing human accountability, say security leaders at ET Tech500 2026",
@@ -417,18 +410,25 @@
    "date": "2026-11-30T23:29:26+00:00"
   },
   {
-   "title": "AWS Quick adds office tools, takes aim at Copilot",
-   "link": "https://www.ciodive.com/news/AWS-quick-adds-office-tools-takes-aim-copilot/875926/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-11-30T21:19:50+00:00"
-  },
-  {
    "title": "Amazon takes another shot at productivity software, this time with AI agents",
    "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
    "source": "Ars Technica",
    "tag": "AI",
    "date": "2026-11-30T20:13:36+00:00"
+  },
+  {
+   "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
+   "link": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
+   "source": "SAP News",
+   "tag": "Enterprise systems",
+   "date": "2026-11-30T12:15:00+00:00"
+  },
+  {
+   "title": "How SAP Is Helping Accelerate India’s Growth",
+   "link": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
+   "source": "SAP News",
+   "tag": "Enterprise systems",
+   "date": "2026-11-30T05:15:00+00:00"
   }
  ]
 }
