@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:23:38.169136+00:00",
+ "generated_at": "2026-12-06T09:03:41.939186+00:00",
  "count": 60,
  "tags": [
   "AI",
@@ -10,6 +10,27 @@
   "Sourcing"
  ],
  "items": [
+  {
+   "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+   "link": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Enterprise systems",
+   "date": "2026-12-06T05:30:00+00:00"
+  },
+  {
+   "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+   "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-05T16:15:00+00:00"
+  },
+  {
+   "title": "MPs probe the price of Britain's AI infrastructure ambitions",
+   "link": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-05T09:24:00+00:00"
+  },
   {
    "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
    "link": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -172,13 +193,6 @@
    "date": "2026-12-04T00:15:44+00:00"
   },
   {
-   "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-   "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-03T22:10:01+00:00"
-  },
-  {
    "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
    "link": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
    "source": "The Register",
@@ -312,13 +326,6 @@
    "date": "2026-12-03T10:15:00+00:00"
   },
   {
-   "title": "HPE’s X10000 context graph gives AI agents a place to look",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-03T09:00:00+00:00"
-  },
-  {
    "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
    "link": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
@@ -422,13 +429,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-11-30T12:15:00+00:00"
-  },
-  {
-   "title": "How SAP Is Helping Accelerate India’s Growth",
-   "link": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-11-30T05:15:00+00:00"
   }
  ]
 }
