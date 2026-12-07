@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:03:41.939186+00:00",
+ "generated_at": "2026-12-07T10:05:13.523322+00:00",
  "count": 60,
  "tags": [
   "AI",
@@ -10,6 +10,97 @@
   "Sourcing"
  ],
  "items": [
+  {
+   "title": "AI agents don’t clock out. Enterprise data architectures need to catch up.",
+   "link": "https://www.ciodive.com/spons/ai-agents-dont-clock-out-enterprise-data-architectures-need-to-catch-up/875811/",
+   "source": "CIO Dive",
+   "tag": "Enterprise systems",
+   "date": "2026-12-07T10:00:00+00:00"
+  },
+  {
+   "title": "Building in AI data sovereignty before agents go rogue",
+   "link": "https://www.ciodive.com/spons/building-in-ai-data-sovereignty-before-agents-go-rogue/875710/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-12-07T10:00:00+00:00"
+  },
+  {
+   "title": "The hidden identity risks that traditional security tools miss in the agentic enterprise",
+   "link": "https://www.ciodive.com/spons/the-hidden-identity-risks-that-traditional-security-tools-miss-in-the-agent/875582/",
+   "source": "CIO Dive",
+   "tag": "Enterprise systems",
+   "date": "2026-12-07T10:00:00+00:00"
+  },
+  {
+   "title": "Power isn't enough — the shift to AI inference means enterprises need to focus on maximum efficiency",
+   "link": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
+   "source": "The Register",
+   "tag": "Enterprise systems",
+   "date": "2026-12-07T09:00:00+00:00"
+  },
+  {
+   "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+   "link": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-07T07:51:00+00:00"
+  },
+  {
+   "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+   "link": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
+   "source": "The Register",
+   "tag": "Cloud",
+   "date": "2026-12-07T05:50:29+00:00"
+  },
+  {
+   "title": "Helping Build India’s Future with Inclusive Social Impact Investments",
+   "link": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/",
+   "source": "SAP News",
+   "tag": "India",
+   "date": "2026-12-07T05:15:00+00:00"
+  },
+  {
+   "title": "VMware sues Rimini Street for alleged license breaches",
+   "link": "https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-07T03:04:15+00:00"
+  },
+  {
+   "title": "Beyond voice recognition: Rethinking identity verification in the age of AI",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/beyond-voice-recognition-rethinking-identity-verification-in-the-age-of-ai/136512840",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-07T02:34:28+00:00"
+  },
+  {
+   "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+   "link": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-07T00:32:33+00:00"
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-06T21:42:49+00:00"
+  },
+  {
+   "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+   "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-06T20:07:00+00:00"
+  },
+  {
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-06T16:32:36+00:00"
+  },
   {
    "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
    "link": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -81,25 +172,11 @@
    "date": "2026-12-04T18:03:45+00:00"
   },
   {
-   "title": "Data centers and startups face big changes with new permitting bill",
-   "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-   "source": "TechCrunch",
-   "tag": "Cloud",
-   "date": "2026-12-04T14:14:01+00:00"
-  },
-  {
    "title": "NASA contractor's $2,000 lunar rover wheel deal could buy him ten years",
    "link": "https://www.theregister.com/offbeat/2026/12/04/nasa-contractors-2000-lunar-rover-wheel-deal-could-buy-him-ten-years/5314576",
    "source": "The Register",
    "tag": "Sourcing",
    "date": "2026-12-04T13:15:00+00:00"
-  },
-  {
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-04T13:00:00+00:00"
   },
   {
    "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
@@ -165,7 +242,7 @@
    "date": "2026-12-04T08:45:00+00:00"
   },
   {
-   "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+   "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions inside PostgreSQ",
    "link": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
    "tag": "AI",
@@ -249,13 +326,6 @@
    "date": "2026-12-03T14:44:00+00:00"
   },
   {
-   "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-03T14:01:00+00:00"
-  },
-  {
    "title": "Companies let AI decide without oversight in place",
    "link": "https://www.ciodive.com/news/AI-making-decisions-without-oversight/876217/",
    "source": "CIO Dive",
@@ -291,20 +361,6 @@
    "date": "2026-12-03T12:00:00+00:00"
   },
   {
-   "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
-   "link": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-03T11:46:00+00:00"
-  },
-  {
-   "title": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
-   "link": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-03T11:38:00+00:00"
-  },
-  {
    "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
    "link": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
    "source": "SAP News",
@@ -312,60 +368,11 @@
    "date": "2026-12-03T11:15:00+00:00"
   },
   {
-   "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
-   "link": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-03T10:30:00+00:00"
-  },
-  {
-   "title": "UK government promises British suppliers a bigger slice of cloud spending",
-   "link": "https://www.theregister.com/public-sector/2026/12/03/uk-government-promises-british-suppliers-a-bigger-slice-of-cloud-spending/5314016",
-   "source": "The Register",
-   "tag": "Cloud",
-   "date": "2026-12-03T10:15:00+00:00"
-  },
-  {
-   "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
-   "link": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-03T09:00:00+00:00"
-  },
-  {
-   "title": "The tech industry has an AI fluency problem",
-   "link": "https://www.ciodive.com/news/tech-industry-ai-fluency-problem/876130/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-02T19:18:08+00:00"
-  },
-  {
-   "title": "AWS Context Goes Generally Available with Free Shared Graphs for Business Agents",
-   "link": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-02T18:14:00+00:00"
-  },
-  {
    "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
    "link": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-02T11:15:00+00:00"
-  },
-  {
-   "title": "Anthropic doubles down on calls for federal regulation of AI",
-   "link": "https://www.ciodive.com/news/anthropic-doubles-down-AI-legislation/876077/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-01T21:25:46+00:00"
-  },
-  {
-   "title": "Cyber defence must operate at machine speed without losing human accountability, say security leaders at ET Tech500 2026",
-   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/cyber-defence-must-operate-at-machine-speed-without-losing-human-accountability-say-security-leaders-at-et-tech500-2026/136317495",
-   "source": "ET CIO",
-   "tag": "Cyber",
-   "date": "2026-12-01T10:30:00+00:00"
   },
   {
    "title": "Cloud economics must shift to value-driven architecture: Technology leaders at ET Tech500 2026",
@@ -422,13 +429,6 @@
    "source": "Ars Technica",
    "tag": "AI",
    "date": "2026-11-30T20:13:36+00:00"
-  },
-  {
-   "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
-   "link": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-11-30T12:15:00+00:00"
   }
  ]
 }
