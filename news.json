@@ -1,14 +1,64 @@
 {
- "generated_at": "2026-12-11T16:43:16.285215+00:00",
+ "generated_at": "2026-12-12T15:45:07.392121+00:00",
  "count": 60,
  "tags": [
   "AI",
   "Cloud",
   "Cyber",
   "Enterprise systems",
-  "India"
+  "India",
+  "Sourcing"
  ],
  "items": [
+  {
+   "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+   "link": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-12T09:30:00+00:00"
+  },
+  {
+   "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+   "link": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-12T07:54:00+00:00"
+  },
+  {
+   "title": "AI incidents are exposing a governance gap. Are enterprises ready?",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-incidents-are-exposing-a-governance-gap-are-enterprises-ready/136671043",
+   "source": "ET CIO",
+   "tag": "Enterprise systems",
+   "date": "2026-12-12T02:34:13+00:00"
+  },
+  {
+   "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+   "link": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Sourcing",
+   "date": "2026-12-11T22:00:00+00:00"
+  },
+  {
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "source": "TechCrunch",
+   "tag": "Cloud",
+   "date": "2026-12-11T20:57:05+00:00"
+  },
+  {
+   "title": "Microsoft discloses another vulnerability in widely used besieged system",
+   "link": "https://www.ciodive.com/news/microsoft-nemesiis-vulnerability-cybersccurity/877141/",
+   "source": "CIO Dive",
+   "tag": "Cyber",
+   "date": "2026-12-11T20:18:00+00:00"
+  },
+  {
+   "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+   "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-11T18:35:40+00:00"
+  },
   {
    "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
    "link": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
@@ -185,25 +235,11 @@
    "date": "2026-12-10T18:49:39+00:00"
   },
   {
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-10T16:39:55+00:00"
-  },
-  {
    "title": "Frontier AI agents keep mum about past indiscretions",
    "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
    "source": "The Register",
    "tag": "AI",
    "date": "2026-12-10T16:35:34+00:00"
-  },
-  {
-   "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-   "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-10T16:00:00+00:00"
   },
   {
    "title": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface",
@@ -381,31 +417,10 @@
    "date": "2026-12-09T12:00:00+00:00"
   },
   {
-   "title": "Talon gets its claws into Royal Navy's carrier drone trials",
-   "link": "https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224",
-   "source": "The Register",
-   "tag": "Cloud",
-   "date": "2026-12-09T09:30:00+00:00"
-  },
-  {
    "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
    "link": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
    "source": "SAP News",
    "tag": "Enterprise systems",
-   "date": "2026-12-09T09:00:00+00:00"
-  },
-  {
-   "title": "No more application data silos: Everpure outlines the secret to data management success",
-   "link": "https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482",
-   "source": "The Register",
-   "tag": "Enterprise systems",
-   "date": "2026-12-09T09:00:00+00:00"
-  },
-  {
-   "title": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions",
-   "link": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
    "date": "2026-12-09T09:00:00+00:00"
   },
   {
@@ -414,20 +429,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-09T07:00:00+00:00"
-  },
-  {
-   "title": "OpenWrt shrinks security support window, citing its small and part-time team",
-   "link": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-09T06:17:35+00:00"
-  },
-  {
-   "title": "Scaling enterprise AI is an infrastructure and efficiency challenge: Greg Sylvester II",
-   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/scaling-enterprise-ai-is-an-infrastructure-and-efficiency-challenge-greg-sylvester-ii/136577796",
-   "source": "ET CIO",
-   "tag": "Enterprise systems",
-   "date": "2026-12-09T02:20:48+00:00"
   }
  ]
 }
