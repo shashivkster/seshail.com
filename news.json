@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T14:40:08.964178+00:00",
+ "generated_at": "2026-12-14T15:57:19.344909+00:00",
  "count": 60,
  "tags": [
   "AI",
@@ -10,6 +10,132 @@
   "Sourcing"
  ],
  "items": [
+  {
+   "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-14T14:31:00+00:00"
+  },
+  {
+   "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+   "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+   "source": "MIT Tech Review",
+   "tag": "AI",
+   "date": "2026-12-14T13:10:00+00:00"
+  },
+  {
+   "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-14T12:34:00+00:00"
+  },
+  {
+   "title": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+   "link": "https://www.infoq.com/news/2026/12/microsoft-outage-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-14T12:00:00+00:00"
+  },
+  {
+   "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
+   "link": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
+   "source": "SAP News",
+   "tag": "Enterprise systems",
+   "date": "2026-12-14T11:15:00+00:00"
+  },
+  {
+   "title": "Differences between Ethics and Regulation in AI Development",
+   "link": "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-14T10:40:00+00:00"
+  },
+  {
+   "title": "Travelodge checks in with customers after booking system breach",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-14T10:15:00+00:00"
+  },
+  {
+   "title": "How CIOs can use workload placement to control AI cost and performance",
+   "link": "https://www.ciodive.com/spons/how-cios-can-use-workload-placement-to-control-ai-cost-and-performance/875816/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "MIT Tech Review",
+   "tag": "AI",
+   "date": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "title": "Custom AI chips could teach Broadcom's customers to cut it out",
+   "link": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-14T09:31:00+00:00"
+  },
+  {
+   "title": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+   "link": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-14T09:00:00+00:00"
+  },
+  {
+   "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
+   "link": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-14T08:38:00+00:00"
+  },
+  {
+   "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+   "link": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-14T06:12:56+00:00"
+  },
+  {
+   "title": "From checklists to intelligence: how artificial intelligence is rewriting M&amp;A IT execution",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/from-checklists-to-intelligence-how-artificial-intelligence-is-rewriting-ma-it-execution/136713652",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-14T02:30:00+00:00"
+  },
+  {
+   "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+   "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-14T01:08:39+00:00"
+  },
+  {
+   "title": "Claude users’ biggest request is AI safety",
+   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-13T19:33:17+00:00"
+  },
+  {
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-13T16:00:00+00:00"
+  },
+  {
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-13T15:00:00+00:00"
+  },
   {
    "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
    "link": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -39,7 +165,7 @@
    "date": "2026-12-12T02:34:13+00:00"
   },
   {
-   "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+   "title": "C++26 Draft Reopened over Contracts Objections, Now Finalized Again",
    "link": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
    "tag": "Sourcing",
@@ -79,13 +205,6 @@
    "source": "TechCrunch",
    "tag": "Cloud",
    "date": "2026-12-11T16:10:27+00:00"
-  },
-  {
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-11T16:05:06+00:00"
   },
   {
    "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
@@ -144,25 +263,11 @@
    "date": "2026-12-11T10:00:00+00:00"
   },
   {
-   "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
-   "link": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-11T09:00:00+00:00"
-  },
-  {
    "title": "At ‘Stupid Idiot University,’ an academic turned a mouse upside down and then complained",
    "link": "https://www.theregister.com/personal-tech/2026/12/11/at-stupid-idiot-university-an-academic-turned-a-mouse-upside-down-and-then-complained/5315786",
    "source": "The Register",
    "tag": "India",
    "date": "2026-12-11T08:30:00+00:00"
-  },
-  {
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "source": "TechCrunch",
-   "tag": "Enterprise systems",
-   "date": "2026-12-11T07:41:20+00:00"
   },
   {
    "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
@@ -207,25 +312,11 @@
    "date": "2026-12-10T20:43:47+00:00"
   },
   {
-   "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
-   "link": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-10T20:10:00+00:00"
-  },
-  {
    "title": "Frontier AI agents keep mum about past indiscretions",
    "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
    "source": "The Register",
    "tag": "AI",
    "date": "2026-12-10T16:35:34+00:00"
-  },
-  {
-   "title": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface",
-   "link": "https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-10T13:25:00+00:00"
   },
   {
    "title": "The Download: An AI doomsday forecast and the end of gas stations",
@@ -240,13 +331,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-10T11:15:00+00:00"
-  },
-  {
-   "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
-   "link": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-10T08:29:00+00:00"
   },
   {
    "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
@@ -277,13 +361,6 @@
    "date": "2026-12-10T00:08:44+00:00"
   },
   {
-   "title": "From space, cloud computing looks like cloud polluting",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712",
-   "source": "The Register",
-   "tag": "Cloud",
-   "date": "2026-12-09T22:45:13+00:00"
-  },
-  {
    "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
    "link": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
    "source": "SAP News",
@@ -312,67 +389,11 @@
    "date": "2026-12-09T20:24:08+00:00"
   },
   {
-   "title": "NASA bids farewell to Mars Odyssey after a quarter-century in orbit",
-   "link": "https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629",
-   "source": "The Register",
-   "tag": "India",
-   "date": "2026-12-09T18:32:00+00:00"
-  },
-  {
-   "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
-   "link": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-09T17:59:00+00:00"
-  },
-  {
-   "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-09T17:18:49+00:00"
-  },
-  {
-   "title": "AI appetite pushes colocation revenue past $20B a quarter",
-   "link": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-09T16:45:00+00:00"
-  },
-  {
-   "title": "Scale Across the New Era of AI Networking",
-   "link": "https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-09T16:00:00+00:00"
-  },
-  {
-   "title": "SMS blaster operator busted after phishing texts hit the cops who pulled him over",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-09T15:49:04+00:00"
-  },
-  {
    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
    "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "source": "MIT Tech Review",
    "tag": "AI",
    "date": "2026-12-09T14:54:05+00:00"
-  },
-  {
-   "title": "Cloudflare hikes R2 storage prices 23%, keeps egress free",
-   "link": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
-   "source": "The Register",
-   "tag": "Cloud",
-   "date": "2026-12-09T14:03:00+00:00"
-  },
-  {
-   "title": "The Download: AI maps the world, and reverse game theory",
-   "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-   "source": "MIT Tech Review",
-   "tag": "AI",
-   "date": "2026-12-09T13:10:00+00:00"
   },
   {
    "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
@@ -387,13 +408,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-09T12:15:00+00:00"
-  },
-  {
-   "title": "Agentic AI calls for new operating models: Forrester",
-   "link": "https://www.ciodive.com/news/agentic-AI-needs-new-operating-frameworks/876757/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-09T12:00:00+00:00"
   },
   {
    "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
@@ -415,20 +429,6 @@
    "source": "ET CIO",
    "tag": "Enterprise systems",
    "date": "2026-12-09T02:20:48+00:00"
-  },
-  {
-   "title": "Colocation revenues boom, driven by hyperscaler demand",
-   "link": "https://www.ciodive.com/news/colocation-revenues-boom-hyperscaler-demand/876742/",
-   "source": "CIO Dive",
-   "tag": "Cloud",
-   "date": "2026-12-08T20:53:28+00:00"
-  },
-  {
-   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "source": "Ars Technica",
-   "tag": "AI",
-   "date": "2026-12-08T19:44:47+00:00"
   }
  ]
 }
