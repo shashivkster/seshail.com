@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:52:44.988725+00:00",
+ "generated_at": "2026-12-19T06:37:09.741961+00:00",
  "count": 60,
  "tags": [
   "AI",
@@ -10,7 +10,161 @@
  ],
  "items": [
   {
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Cybersecurity leaders are not alright",
+   "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+   "source": "TechCrunch",
+   "tag": "Cyber",
+   "date": "2026-12-19T02:45:00+00:00"
+  },
+  {
+   "title": "Redesign work, rethink metrics, govern agents, measure value: 2027 enterprise AI playbook",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/redesign-work-rethink-metrics-govern-agents-measure-value-2027-enterprise-ai-playbook/136867190",
+   "source": "ET CIO",
+   "tag": "Enterprise systems",
+   "date": "2026-12-19T02:34:02+00:00"
+  },
+  {
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-18T23:43:27+00:00"
+  },
+  {
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-18T22:19:44+00:00"
+  },
+  {
+   "title": "Perplexity's new agent collaborates with a medley of models",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+   "source": "The Register",
+   "tag": "Enterprise systems",
+   "date": "2026-12-18T21:24:17+00:00"
+  },
+  {
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-18T20:48:26+00:00"
+  },
+  {
+   "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-18T20:47:01+00:00"
+  },
+  {
+   "title": "Neoclouds grapple with debt reliance, their place in the AI ecosystem",
+   "link": "https://www.ciodive.com/news/neoclouds-debt-place-in-ai-ecosystem/886356/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-12-18T20:33:51+00:00"
+  },
+  {
+   "title": "Senators press regulators on banks’ cyber preparedness",
+   "link": "https://www.ciodive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886236/",
+   "source": "CIO Dive",
+   "tag": "Cyber",
+   "date": "2026-12-18T20:26:00+00:00"
+  },
+  {
+   "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+   "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-18T18:06:04+00:00"
+  },
+  {
+   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+   "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+   "source": "TechCrunch",
+   "tag": "Cyber",
+   "date": "2026-12-18T17:04:15+00:00"
+  },
+  {
+   "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-18T16:55:00+00:00"
+  },
+  {
+   "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+   "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-18T16:23:46+00:00"
+  },
+  {
+   "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+   "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-18T16:18:00+00:00"
+  },
+  {
+   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+   "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-18T14:27:00+00:00"
+  },
+  {
+   "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+   "link": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-18T14:16:00+00:00"
+  },
+  {
+   "title": "How AI cost management shaped FinOps this year",
+   "link": "https://www.ciodive.com/news/how-ai-cost-management-shaped-finops-2026/886228/",
+   "source": "CIO Dive",
+   "tag": "AI",
+   "date": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+   "link": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "title": "Enterprises eye PostgreSQL escape route from Oracle",
+   "link": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+   "source": "The Register",
+   "tag": "Enterprise systems",
+   "date": "2026-12-18T11:00:00+00:00"
+  },
+  {
+   "title": "The shocking methane math of the data center boom",
+   "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+   "source": "MIT Tech Review",
+   "tag": "Cloud",
+   "date": "2026-12-18T10:00:00+00:00"
+  },
+  {
+   "title": "Grafana Cloud Agent Observability Reaches GA",
+   "link": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-18T10:00:00+00:00"
+  },
+  {
+   "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+   "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-18T09:30:00+00:00"
+  },
+  {
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "source": "TechCrunch",
    "tag": "AI",
@@ -87,7 +241,7 @@
    "date": "2026-12-17T19:49:13+00:00"
   },
   {
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "source": "TechCrunch",
    "tag": "AI",
@@ -99,13 +253,6 @@
    "source": "The Register",
    "tag": "Enterprise systems",
    "date": "2026-12-17T17:35:00+00:00"
-  },
-  {
-   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-   "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-17T17:30:00+00:00"
   },
   {
    "title": "OVHcloud workers turn up the heat over sweltering datacenters",
@@ -220,25 +367,11 @@
    "date": "2026-12-16T13:30:00+00:00"
   },
   {
-   "title": "Making data security an advantage in the AI era",
-   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "source": "MIT Tech Review",
-   "tag": "AI",
-   "date": "2026-12-16T13:00:00+00:00"
-  },
-  {
    "title": "AI is missing from most ethics codes. Here’s how tech chiefs can help",
    "link": "https://www.ciodive.com/news/AI-ethics-code-CIO-strategies/877367/",
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-16T12:00:00+00:00"
-  },
-  {
-   "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-   "link": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-16T11:45:00+00:00"
   },
   {
    "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
@@ -248,76 +381,6 @@
    "date": "2026-12-16T11:15:00+00:00"
   },
   {
-   "title": "Presentation: Reliable Retrieval for Production AI Systems",
-   "link": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-16T11:00:00+00:00"
-  },
-  {
-   "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
-   "link": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-16T10:14:00+00:00"
-  },
-  {
-   "title": "Introducing AI @ Work",
-   "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-   "source": "MIT Tech Review",
-   "tag": "AI",
-   "date": "2026-12-16T10:00:00+00:00"
-  },
-  {
-   "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-16T09:35:00+00:00"
-  },
-  {
-   "title": "Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code",
-   "link": "https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-16T09:00:00+00:00"
-  },
-  {
-   "title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
-   "link": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-16T08:47:00+00:00"
-  },
-  {
-   "title": "Security through obscurity is over: All software must now be open source",
-   "link": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-16T08:32:00+00:00"
-  },
-  {
-   "title": "Scaling Git for Agents: inside Cloudflare’s 40 Million Repository Architecture",
-   "link": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-16T07:00:00+00:00"
-  },
-  {
-   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-   "link": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-16T03:50:45+00:00"
-  },
-  {
-   "title": "I spy with my little AI",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-15T21:08:31+00:00"
-  },
-  {
    "title": "Google leads pack among integrated AI providers",
    "link": "https://www.ciodive.com/news/google-leads-integrated-ai-providers-gartner/885961/",
    "source": "CIO Dive",
@@ -325,53 +388,11 @@
    "date": "2026-12-15T20:09:06+00:00"
   },
   {
-   "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-   "source": "The Register",
-   "tag": "Enterprise systems",
-   "date": "2026-12-15T18:38:00+00:00"
-  },
-  {
-   "title": "Chipotle deploys forecast tool, creates AI exec role",
-   "link": "https://www.ciodive.com/news/chipotle-appoints-AI-executive-forecast-tool/885916/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-15T16:52:31+00:00"
-  },
-  {
-   "title": "The Download: Teaching robots to move and the AI clone economy",
-   "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-   "source": "MIT Tech Review",
-   "tag": "AI",
-   "date": "2026-12-15T13:10:00+00:00"
-  },
-  {
-   "title": "How engineers at American Express, U.S. Bank own AI work",
-   "link": "https://www.ciodive.com/news/american-express-us-bank-engineering-AI/877295/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
    "title": "Meyer Turku Sets Course for SAP Cloud ERP",
    "link": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-15T11:15:00+00:00"
-  },
-  {
-   "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
-   "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-15T10:00:00+00:00"
-  },
-  {
-   "title": "Trump memo stresses lagging cyber defenses amid AI-fueled attack surge",
-   "link": "https://www.ciodive.com/news/trump-memo-stresses-unmet-cyber-defenses-amid-ai-fueled-attack-surge/877281/",
-   "source": "CIO Dive",
-   "tag": "Cyber",
-   "date": "2026-12-14T20:23:00+00:00"
   },
   {
    "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
@@ -407,27 +428,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-09T21:05:00+00:00"
-  },
-  {
-   "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
-   "link": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-09T13:00:00+00:00"
-  },
-  {
-   "title": "Promocean Puts AI to Work on Procurement with SAP Business AI",
-   "link": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-09T12:15:00+00:00"
-  },
-  {
-   "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
-   "link": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-09T09:00:00+00:00"
   }
  ]
 }
