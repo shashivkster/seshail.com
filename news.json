@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:37:09.741961+00:00",
+ "generated_at": "2026-12-20T06:45:52.311208+00:00",
  "count": 60,
  "tags": [
   "AI",
@@ -9,6 +9,41 @@
   "India"
  ],
  "items": [
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-19T20:43:28+00:00"
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-19T20:05:57+00:00"
+  },
+  {
+   "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+   "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-19T14:17:00+00:00"
+  },
+  {
+   "title": "Never-before-seen cyberweapon used in US water system attacks",
+   "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+   "source": "The Register",
+   "tag": "Cyber",
+   "date": "2026-12-19T10:39:00+00:00"
+  },
+  {
+   "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+   "link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-19T10:29:00+00:00"
+  },
   {
    "title": "Cybersecurity leaders are not alright",
    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
@@ -241,13 +276,6 @@
    "date": "2026-12-17T19:49:13+00:00"
   },
   {
-   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-17T18:29:37+00:00"
-  },
-  {
    "title": "Oracle squashes critical database bug that's been lurking since 2002",
    "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
    "source": "The Register",
@@ -346,13 +374,6 @@
    "date": "2026-12-16T16:45:00+00:00"
   },
   {
-   "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
-   "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-16T14:56:00+00:00"
-  },
-  {
    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
    "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
    "source": "MIT Tech Review",
@@ -407,27 +428,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-11T11:15:00+00:00"
-  },
-  {
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "source": "Ars Technica",
-   "tag": "Cyber",
-   "date": "2026-12-10T21:02:53+00:00"
-  },
-  {
-   "title": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
-   "link": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-10T11:15:00+00:00"
-  },
-  {
-   "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
-   "link": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-09T21:05:00+00:00"
   }
  ]
 }
