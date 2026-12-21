@@ -1,14 +1,64 @@
 {
- "generated_at": "2026-12-20T06:45:52.311208+00:00",
+ "generated_at": "2026-12-21T07:30:47.401816+00:00",
  "count": 60,
  "tags": [
   "AI",
   "Cloud",
   "Cyber",
+  "Delivery",
   "Enterprise systems",
   "India"
  ],
  "items": [
+  {
+   "title": "Building India’s AI future: The role of sovereign cloud infrastructure",
+   "link": "https://cio.economictimes.indiatimes.com/news/digital-sovereignty/building-indias-ai-future-the-role-of-sovereign-cloud-infrastructure/136908149",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-21T02:31:00+00:00"
+  },
+  {
+   "title": "India’s next AI frontier lies in autonomy, sovereignty and scale: Nisheeth Srivastava, Chief Technology and Innovation Officer – India, Capgemini",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indias-next-ai-frontier-lies-in-autonomy-sovereignty-and-scale-nisheeth-srivastava-chief-technology-and-innovation-officer-india-capgemini/136908079",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-21T02:30:00+00:00"
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-21T01:00:00+00:00"
+  },
+  {
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-20T21:48:42+00:00"
+  },
+  {
+   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+   "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-20T18:00:00+00:00"
+  },
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-20T17:26:34+00:00"
+  },
+  {
+   "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+   "link": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+   "source": "The Register",
+   "tag": "Delivery",
+   "date": "2026-12-20T13:30:00+00:00"
+  },
   {
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -164,7 +214,7 @@
    "date": "2026-12-18T12:00:00+00:00"
   },
   {
-   "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+   "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle",
    "link": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
    "tag": "AI",
@@ -199,20 +249,6 @@
    "date": "2026-12-18T09:30:00+00:00"
   },
   {
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-18T01:32:25+00:00"
-  },
-  {
-   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-   "source": "TechCrunch",
-   "tag": "India",
-   "date": "2026-12-18T01:02:00+00:00"
-  },
-  {
    "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
    "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
    "source": "The Register",
@@ -241,32 +277,11 @@
    "date": "2026-12-18T00:01:00+00:00"
   },
   {
-   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-   "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-17T22:55:45+00:00"
-  },
-  {
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "source": "TechCrunch",
-   "tag": "Cloud",
-   "date": "2026-12-17T22:16:36+00:00"
-  },
-  {
    "title": "Demand for AI governance training boomed in 2026",
    "link": "https://www.ciodive.com/news/AI-training-datacamp-cybersecurity-governance/886229/",
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-17T21:09:00+00:00"
-  },
-  {
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-17T20:58:38+00:00"
   },
   {
    "title": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
@@ -337,13 +352,6 @@
    "source": "InfoQ",
    "tag": "Cyber",
    "date": "2026-12-17T09:00:00+00:00"
-  },
-  {
-   "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
-   "link": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-17T06:06:00+00:00"
   },
   {
    "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
@@ -421,13 +429,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-14T11:15:00+00:00"
-  },
-  {
-   "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
-   "link": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-11T11:15:00+00:00"
   }
  ]
 }
