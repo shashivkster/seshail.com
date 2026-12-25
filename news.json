@@ -1,15 +1,70 @@
 {
- "generated_at": "2026-12-24T07:36:37.286874+00:00",
- "count": 59,
+ "generated_at": "2026-12-25T07:49:30.070147+00:00",
+ "count": 52,
  "tags": [
   "AI",
   "Cloud",
   "Cyber",
   "Delivery",
-  "Enterprise systems",
-  "India"
+  "Enterprise systems"
  ],
  "items": [
+  {
+   "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+   "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-25T07:09:00+00:00"
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-24T22:32:42+00:00"
+  },
+  {
+   "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+   "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-24T18:28:16+00:00"
+  },
+  {
+   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+   "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-24T16:38:02+00:00"
+  },
+  {
+   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+   "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+   "source": "TechCrunch",
+   "tag": "Cloud",
+   "date": "2026-12-24T15:40:17+00:00"
+  },
+  {
+   "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
+   "link": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+   "source": "The Register",
+   "tag": "Enterprise systems",
+   "date": "2026-12-24T12:39:00+00:00"
+  },
+  {
+   "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+   "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-24T11:42:00+00:00"
+  },
+  {
+   "title": "AI is giving people an extreme case of future shock",
+   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "source": "MIT Tech Review",
+   "tag": "AI",
+   "date": "2026-12-24T10:00:00+00:00"
+  },
   {
    "title": "Why AI-generated code and tests need independent verification in enterprise software",
    "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/why-ai-generated-code-and-tests-need-independent-verification-in-enterprise-software/137000984",
@@ -151,13 +206,6 @@
    "date": "2026-12-22T15:00:00+00:00"
   },
   {
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "source": "TechCrunch",
-   "tag": "India",
-   "date": "2026-12-22T13:33:18+00:00"
-  },
-  {
    "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
    "link": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
    "source": "The Register",
@@ -214,32 +262,11 @@
    "date": "2026-12-22T02:35:48+00:00"
   },
   {
-   "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
-   "link": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-21T22:12:00+00:00"
-  },
-  {
    "title": "Anthropic's AI-first language rattles suspicious programmers",
    "link": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
    "source": "The Register",
    "tag": "Delivery",
    "date": "2026-12-21T22:07:38+00:00"
-  },
-  {
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-21T21:55:48+00:00"
-  },
-  {
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-21T21:35:40+00:00"
   },
   {
    "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
@@ -268,13 +295,6 @@
    "source": "The Register",
    "tag": "Enterprise systems",
    "date": "2026-12-21T19:22:25+00:00"
-  },
-  {
-   "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
-   "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Enterprise systems",
-   "date": "2026-12-21T18:20:00+00:00"
   },
   {
    "title": "Royal College of Surgeons scrubs IT systems after cyberattack",
@@ -319,20 +339,6 @@
    "date": "2026-12-21T02:30:00+00:00"
   },
   {
-   "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
-   "link": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
-   "source": "The Register",
-   "tag": "Delivery",
-   "date": "2026-12-20T13:30:00+00:00"
-  },
-  {
-   "title": "Never-before-seen cyberweapon used in US water system attacks",
-   "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-19T10:39:00+00:00"
-  },
-  {
    "title": "Redesign work, rethink metrics, govern agents, measure value: 2027 enterprise AI playbook",
    "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/redesign-work-rethink-metrics-govern-agents-measure-value-2027-enterprise-ai-playbook/136867190",
    "source": "ET CIO",
@@ -340,60 +346,11 @@
    "date": "2026-12-19T02:34:02+00:00"
   },
   {
-   "title": "Perplexity's new agent collaborates with a medley of models",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-   "source": "The Register",
-   "tag": "Enterprise systems",
-   "date": "2026-12-18T21:24:17+00:00"
-  },
-  {
-   "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-18T20:47:01+00:00"
-  },
-  {
    "title": "Neoclouds grapple with debt reliance, their place in the AI ecosystem",
    "link": "https://www.ciodive.com/news/neoclouds-debt-place-in-ai-ecosystem/886356/",
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-18T20:33:51+00:00"
-  },
-  {
-   "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-   "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-18T18:06:04+00:00"
-  },
-  {
-   "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-18T16:55:00+00:00"
-  },
-  {
-   "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-   "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-18T16:23:46+00:00"
-  },
-  {
-   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-   "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-18T14:27:00+00:00"
-  },
-  {
-   "title": "Enterprises eye PostgreSQL escape route from Oracle",
-   "link": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
-   "source": "The Register",
-   "tag": "Enterprise systems",
-   "date": "2026-12-18T11:00:00+00:00"
   },
   {
    "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
@@ -415,13 +372,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-15T11:15:00+00:00"
-  },
-  {
-   "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-   "link": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-14T11:15:00+00:00"
   }
  ]
 }
