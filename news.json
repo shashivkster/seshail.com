@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T07:49:30.070147+00:00",
- "count": 52,
+ "generated_at": "2026-12-26T07:29:58.600278+00:00",
+ "count": 54,
  "tags": [
   "AI",
   "Cloud",
@@ -9,6 +9,48 @@
   "Enterprise systems"
  ],
  "items": [
+  {
+   "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+   "link": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-26T07:07:00+00:00"
+  },
+  {
+   "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+   "link": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-26T05:09:00+00:00"
+  },
+  {
+   "title": "AI in 2027: The year the economics have to work",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-in-2027-the-year-the-economics-have-to-work/137052076",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-26T02:36:15+00:00"
+  },
+  {
+   "title": "Five AI shifts set to reshape the energy sector in 2027, from governance to cyber defense",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/five-ai-shifts-set-to-reshape-the-energy-sector-in-2027-from-governance-to-cyber-defense/137052011",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-26T02:31:00+00:00"
+  },
+  {
+   "title": "APIs: The technology layer that defined enterprise transformation in 2026",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/apis-the-technology-layer-that-defined-enterprise-transformation-in-2026/137051983",
+   "source": "ET CIO",
+   "tag": "Enterprise systems",
+   "date": "2026-12-26T02:30:00+00:00"
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-25T23:25:29+00:00"
+  },
   {
    "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
    "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -141,13 +183,6 @@
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-23T12:00:00+00:00"
-  },
-  {
-   "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-   "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-23T09:00:00+00:00"
   },
   {
    "title": "India’s AI adoption outpaces reliability as fragmented observability tools fuel daily outages",
@@ -283,13 +318,6 @@
    "date": "2026-12-21T20:23:00+00:00"
   },
   {
-   "title": "Why biologists sense an AI reckoning ahead",
-   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "source": "MIT Tech Review",
-   "tag": "AI",
-   "date": "2026-12-21T19:26:41+00:00"
-  },
-  {
    "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
    "link": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
    "source": "The Register",
@@ -339,13 +367,6 @@
    "date": "2026-12-21T02:30:00+00:00"
   },
   {
-   "title": "Redesign work, rethink metrics, govern agents, measure value: 2027 enterprise AI playbook",
-   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/redesign-work-rethink-metrics-govern-agents-measure-value-2027-enterprise-ai-playbook/136867190",
-   "source": "ET CIO",
-   "tag": "Enterprise systems",
-   "date": "2026-12-19T02:34:02+00:00"
-  },
-  {
    "title": "Neoclouds grapple with debt reliance, their place in the AI ecosystem",
    "link": "https://www.ciodive.com/news/neoclouds-debt-place-in-ai-ecosystem/886356/",
    "source": "CIO Dive",
@@ -365,13 +386,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-16T11:15:00+00:00"
-  },
-  {
-   "title": "Meyer Turku Sets Course for SAP Cloud ERP",
-   "link": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-15T11:15:00+00:00"
   }
  ]
 }
