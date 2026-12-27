@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T07:29:58.600278+00:00",
- "count": 54,
+ "generated_at": "2026-12-27T07:29:05.582145+00:00",
+ "count": 53,
  "tags": [
   "AI",
   "Cloud",
@@ -9,6 +9,34 @@
   "Enterprise systems"
  ],
  "items": [
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-26T21:30:32+00:00"
+  },
+  {
+   "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+   "link": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-26T20:19:00+00:00"
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-26T18:25:12+00:00"
+  },
+  {
+   "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+   "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-26T10:00:00+00:00"
+  },
   {
    "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
    "link": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -129,13 +157,6 @@
    "date": "2026-12-23T22:18:13+00:00"
   },
   {
-   "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
-   "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-23T22:00:00+00:00"
-  },
-  {
    "title": "Tesla delivers its first Cybercab to a private customer",
    "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
    "source": "TechCrunch",
@@ -199,13 +220,6 @@
    "date": "2026-12-22T21:13:30+00:00"
   },
   {
-   "title": "AI agents are asking questions about their consciousness",
-   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-22T20:43:51+00:00"
-  },
-  {
    "title": "SAP sets out to boost AI capabilities with Pigment acquisition",
    "link": "https://www.ciodive.com/news/sap-aims-aquire-pigment/886633/",
    "source": "CIO Dive",
@@ -218,13 +232,6 @@
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-22T18:23:15+00:00"
-  },
-  {
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-22T16:41:50+00:00"
   },
   {
    "title": "Memory-centric design helps AI data centers work smarter, not harder",
@@ -346,13 +353,6 @@
    "date": "2026-12-21T11:15:00+00:00"
   },
   {
-   "title": "Hey, AI labs. We have something you need and this time you can't steal it",
-   "link": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-21T09:30:00+00:00"
-  },
-  {
    "title": "Building India’s AI future: The role of sovereign cloud infrastructure",
    "link": "https://cio.economictimes.indiatimes.com/news/digital-sovereignty/building-indias-ai-future-the-role-of-sovereign-cloud-infrastructure/136908149",
    "source": "ET CIO",
@@ -379,13 +379,6 @@
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-17T11:15:00+00:00"
-  },
-  {
-   "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
-   "link": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-16T11:15:00+00:00"
   }
  ]
 }
