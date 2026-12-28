@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T07:29:05.582145+00:00",
- "count": 53,
+ "generated_at": "2026-12-28T08:27:39.665442+00:00",
+ "count": 51,
  "tags": [
   "AI",
   "Cloud",
@@ -9,6 +9,62 @@
   "Enterprise systems"
  ],
  "items": [
+  {
+   "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+   "link": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-28T08:24:00+00:00"
+  },
+  {
+   "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+   "link": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-28T06:06:00+00:00"
+  },
+  {
+   "title": "Insurers&#039; AI push may promise speed, but human oversight and customer trust remain at stake",
+   "link": "https://cio.economictimes.indiatimes.com/news/corporate-news/insurers-ai-push-may-promise-speed-but-human-oversight-and-customer-trust-remain-at-stake/137095675",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-28T03:09:04+00:00"
+  },
+  {
+   "title": "Who should be accountable when an AI agent makes a business decision?",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/who-should-be-accountable-when-an-ai-agent-makes-a-business-decision/137094942",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-28T02:30:00+00:00"
+  },
+  {
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "source": "TechCrunch",
+   "tag": "Cyber",
+   "date": "2026-12-27T17:18:49+00:00"
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "tag": "Cyber",
+   "date": "2026-12-27T17:00:00+00:00"
+  },
+  {
+   "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+   "link": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-27T11:41:00+00:00"
+  },
+  {
+   "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+   "link": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-27T11:18:00+00:00"
+  },
   {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -143,46 +199,11 @@
    "date": "2026-12-24T02:34:51+00:00"
   },
   {
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-23T22:19:38+00:00"
-  },
-  {
    "title": "Developers share 3 ways to keep your AI agents from going rogue",
    "link": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
    "source": "The Register",
    "tag": "AI",
    "date": "2026-12-23T22:18:13+00:00"
-  },
-  {
-   "title": "Tesla delivers its first Cybercab to a private customer",
-   "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-23T19:27:01+00:00"
-  },
-  {
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-23T18:51:10+00:00"
-  },
-  {
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-23T18:12:10+00:00"
-  },
-  {
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-23T16:43:29+00:00"
   },
   {
    "title": "Scaling AI requires new cost playbook, Gartner says",
@@ -211,13 +232,6 @@
    "source": "ET CIO",
    "tag": "AI",
    "date": "2026-12-23T02:30:00+00:00"
-  },
-  {
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-22T21:13:30+00:00"
   },
   {
    "title": "SAP sets out to boost AI capabilities with Pigment acquisition",
@@ -339,13 +353,6 @@
    "date": "2026-12-21T14:28:00+00:00"
   },
   {
-   "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-21T12:32:00+00:00"
-  },
-  {
    "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
    "link": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
    "source": "SAP News",
@@ -353,32 +360,11 @@
    "date": "2026-12-21T11:15:00+00:00"
   },
   {
-   "title": "Building India’s AI future: The role of sovereign cloud infrastructure",
-   "link": "https://cio.economictimes.indiatimes.com/news/digital-sovereignty/building-indias-ai-future-the-role-of-sovereign-cloud-infrastructure/136908149",
-   "source": "ET CIO",
-   "tag": "AI",
-   "date": "2026-12-21T02:31:00+00:00"
-  },
-  {
-   "title": "India’s next AI frontier lies in autonomy, sovereignty and scale: Nisheeth Srivastava, Chief Technology and Innovation Officer – India, Capgemini",
-   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indias-next-ai-frontier-lies-in-autonomy-sovereignty-and-scale-nisheeth-srivastava-chief-technology-and-innovation-officer-india-capgemini/136908079",
-   "source": "ET CIO",
-   "tag": "AI",
-   "date": "2026-12-21T02:30:00+00:00"
-  },
-  {
    "title": "Neoclouds grapple with debt reliance, their place in the AI ecosystem",
    "link": "https://www.ciodive.com/news/neoclouds-debt-place-in-ai-ecosystem/886356/",
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-18T20:33:51+00:00"
-  },
-  {
-   "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
-   "link": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-17T11:15:00+00:00"
   }
  ]
 }
