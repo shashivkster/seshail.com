@@ -1,20 +1,75 @@
 {
- "generated_at": "2026-12-28T08:27:39.665442+00:00",
- "count": 51,
+ "generated_at": "2026-12-29T08:34:48.162349+00:00",
+ "count": 36,
  "tags": [
   "AI",
   "Cloud",
   "Cyber",
-  "Delivery",
   "Enterprise systems"
  ],
  "items": [
   {
-   "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-   "link": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
-   "source": "The Register",
+   "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+   "link": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
    "tag": "AI",
-   "date": "2026-12-28T08:24:00+00:00"
+   "date": "2026-12-29T06:03:00+00:00"
+  },
+  {
+   "title": "Inside the AI data pipeline: the overlooked privacy risks that emerge before a model ever answers",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/inside-the-ai-data-pipeline-the-overlooked-privacy-risks-that-emerge-before-a-model-ever-answers/137125735",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2026-12-29T02:30:00+00:00"
+  },
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch",
+   "tag": "Cyber",
+   "date": "2026-12-28T22:30:28+00:00"
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-28T21:27:00+00:00"
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-28T20:33:01+00:00"
+  },
+  {
+   "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+   "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-28T19:00:00+00:00"
+  },
+  {
+   "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+   "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "tag": "Cyber",
+   "date": "2026-12-28T15:00:00+00:00"
+  },
+  {
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica",
+   "tag": "AI",
+   "date": "2026-12-28T13:00:38+00:00"
+  },
+  {
+   "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
+   "link": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-28T11:39:00+00:00"
   },
   {
    "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
@@ -52,14 +107,7 @@
    "date": "2026-12-27T17:00:00+00:00"
   },
   {
-   "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-   "link": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-27T11:41:00+00:00"
-  },
-  {
-   "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+   "title": "Bend 2: a New Fast Language for LLMs with Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
    "link": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
    "tag": "AI",
@@ -101,13 +149,6 @@
    "date": "2026-12-26T07:07:00+00:00"
   },
   {
-   "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
-   "link": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-26T05:09:00+00:00"
-  },
-  {
    "title": "AI in 2027: The year the economics have to work",
    "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-in-2027-the-year-the-economics-have-to-work/137052076",
    "source": "ET CIO",
@@ -129,62 +170,6 @@
    "date": "2026-12-26T02:30:00+00:00"
   },
   {
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-25T23:25:29+00:00"
-  },
-  {
-   "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
-   "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Cloud",
-   "date": "2026-12-25T07:09:00+00:00"
-  },
-  {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-24T22:32:42+00:00"
-  },
-  {
-   "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-   "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-24T18:28:16+00:00"
-  },
-  {
-   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-   "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-24T16:38:02+00:00"
-  },
-  {
-   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-   "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-   "source": "TechCrunch",
-   "tag": "Cloud",
-   "date": "2026-12-24T15:40:17+00:00"
-  },
-  {
-   "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
-   "link": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
-   "source": "The Register",
-   "tag": "Enterprise systems",
-   "date": "2026-12-24T12:39:00+00:00"
-  },
-  {
-   "title": "Testing AI Systems: Same Techniques on a Different Landscape",
-   "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-24T11:42:00+00:00"
-  },
-  {
    "title": "AI is giving people an extreme case of future shock",
    "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
    "source": "MIT Tech Review",
@@ -197,13 +182,6 @@
    "source": "ET CIO",
    "tag": "Enterprise systems",
    "date": "2026-12-24T02:34:51+00:00"
-  },
-  {
-   "title": "Developers share 3 ways to keep your AI agents from going rogue",
-   "link": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-23T22:18:13+00:00"
   },
   {
    "title": "Scaling AI requires new cost playbook, Gartner says",
@@ -248,27 +226,6 @@
    "date": "2026-12-22T18:23:15+00:00"
   },
   {
-   "title": "Memory-centric design helps AI data centers work smarter, not harder",
-   "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-22T16:00:00+00:00"
-  },
-  {
-   "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-   "link": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-22T15:00:00+00:00"
-  },
-  {
-   "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-22T13:30:00+00:00"
-  },
-  {
    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
    "source": "MIT Tech Review",
@@ -283,53 +240,11 @@
    "date": "2026-12-22T12:00:00+00:00"
   },
   {
-   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-   "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-   "source": "The Register",
-   "tag": "Cloud",
-   "date": "2026-12-22T11:26:00+00:00"
-  },
-  {
-   "title": "AI in science: 5 existential questions, answered",
-   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "source": "MIT Tech Review",
-   "tag": "AI",
-   "date": "2026-12-22T10:00:00+00:00"
-  },
-  {
-   "title": "The missing middle of AI infrastructure",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-22T09:00:00+00:00"
-  },
-  {
    "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
    "link": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-22T07:30:00+00:00"
-  },
-  {
-   "title": "The sovereign enterprise: Building and using AI on your own terms",
-   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/the-sovereign-enterprise-building-and-using-ai-on-your-own-terms/136936906",
-   "source": "ET CIO",
-   "tag": "Enterprise systems",
-   "date": "2026-12-22T02:35:48+00:00"
-  },
-  {
-   "title": "Anthropic's AI-first language rattles suspicious programmers",
-   "link": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
-   "source": "The Register",
-   "tag": "Delivery",
-   "date": "2026-12-21T22:07:38+00:00"
-  },
-  {
-   "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-   "link": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-21T21:18:51+00:00"
   },
   {
    "title": "Enterprises find technical debt lurking in AI-generated code",
@@ -339,32 +254,11 @@
    "date": "2026-12-21T20:23:00+00:00"
   },
   {
-   "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-   "source": "The Register",
-   "tag": "Enterprise systems",
-   "date": "2026-12-21T19:22:25+00:00"
-  },
-  {
-   "title": "Royal College of Surgeons scrubs IT systems after cyberattack",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
-   "source": "The Register",
-   "tag": "Cyber",
-   "date": "2026-12-21T14:28:00+00:00"
-  },
-  {
    "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
    "link": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
    "source": "SAP News",
    "tag": "Enterprise systems",
    "date": "2026-12-21T11:15:00+00:00"
-  },
-  {
-   "title": "Neoclouds grapple with debt reliance, their place in the AI ecosystem",
-   "link": "https://www.ciodive.com/news/neoclouds-debt-place-in-ai-ecosystem/886356/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-18T20:33:51+00:00"
   }
  ]
 }
