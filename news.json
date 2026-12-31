@@ -1,13 +1,56 @@
 {
- "generated_at": "2026-12-30T08:08:55.496761+00:00",
+ "generated_at": "2026-12-31T08:10:22.948696+00:00",
  "count": 48,
  "tags": [
   "AI",
   "Cloud",
   "Cyber",
-  "Enterprise systems"
+  "Enterprise systems",
+  "India"
  ],
  "items": [
+  {
+   "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+   "link": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-31T07:07:00+00:00"
+  },
+  {
+   "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+   "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-31T07:06:00+00:00"
+  },
+  {
+   "title": "From reactive to predictive: How technology is reshaping India&#039;s healthcare supply chain",
+   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/from-reactive-to-predictive-how-technology-is-reshaping-indias-healthcare-supply-chain/137186505",
+   "source": "ET CIO",
+   "tag": "India",
+   "date": "2026-12-31T02:56:43+00:00"
+  },
+  {
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "source": "TechCrunch",
+   "tag": "Cyber",
+   "date": "2026-12-30T17:05:00+00:00"
+  },
+  {
+   "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+   "link": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Cloud",
+   "date": "2026-12-30T17:00:00+00:00"
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-30T15:27:00+00:00"
+  },
   {
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -121,13 +164,6 @@
    "date": "2026-12-28T19:00:00+00:00"
   },
   {
-   "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-   "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-28T15:00:00+00:00"
-  },
-  {
    "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
    "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
    "source": "The Register",
@@ -163,13 +199,6 @@
    "date": "2026-12-28T08:24:00+00:00"
   },
   {
-   "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
-   "link": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-28T06:06:00+00:00"
-  },
-  {
    "title": "Insurers&#039; AI push may promise speed, but human oversight and customer trust remain at stake",
    "link": "https://cio.economictimes.indiatimes.com/news/corporate-news/insurers-ai-push-may-promise-speed-but-human-oversight-and-customer-trust-remain-at-stake/137095675",
    "source": "ET CIO",
@@ -189,13 +218,6 @@
    "source": "The Register",
    "tag": "AI",
    "date": "2026-12-27T11:41:00+00:00"
-  },
-  {
-   "title": "Bend 2: a New Fast Language for LLMs with Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
-   "link": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-27T11:18:00+00:00"
   },
   {
    "title": "AI in 2027: The year the economics have to work",
@@ -254,13 +276,6 @@
    "date": "2026-12-23T14:11:00+00:00"
   },
   {
-   "title": "The Download: Science’s existential AI crisis and the right to know",
-   "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-   "source": "MIT Tech Review",
-   "tag": "AI",
-   "date": "2026-12-23T13:10:00+00:00"
-  },
-  {
    "title": "5 state AI laws to watch in 2027",
    "link": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/",
    "source": "CIO Dive",
@@ -308,20 +323,6 @@
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-   "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-   "source": "The Register",
-   "tag": "Cloud",
-   "date": "2026-12-22T11:26:00+00:00"
-  },
-  {
-   "title": "The missing middle of AI infrastructure",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-22T09:00:00+00:00"
   },
   {
    "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
