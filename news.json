@@ -1,16 +1,80 @@
 {
- "generated_at": "2026-12-31T08:10:22.948696+00:00",
- "count": 48,
+ "generated_at": "2027-01-01T08:39:01.643688+00:00",
+ "count": 43,
  "tags": [
   "AI",
   "Cloud",
   "Cyber",
+  "Data",
   "Enterprise systems",
   "India"
  ],
  "items": [
   {
-   "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+   "title": "Preventive data center maintenance can cut outages, energy use and emissions in India",
+   "link": "https://cio.economictimes.indiatimes.com/news/data-center/preventive-data-center-maintenance-can-cut-outages-energy-use-and-emissions-in-india/137214355",
+   "source": "ET CIO",
+   "tag": "Cloud",
+   "date": "2027-01-01T02:43:16+00:00"
+  },
+  {
+   "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+   "link": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "Data",
+   "date": "2026-12-31T19:52:00+00:00"
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-31T19:27:58+00:00"
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "tag": "AI",
+   "date": "2026-12-31T18:30:00+00:00"
+  },
+  {
+   "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+   "link": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2026-12-31T17:17:01+00:00"
+  },
+  {
+   "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+   "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-31T15:00:00+00:00"
+  },
+  {
+   "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+   "link": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-31T12:00:00+00:00"
+  },
+  {
+   "title": "How Artificial Intelligence Changes the Work of Software Engineers",
+   "link": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2026-12-31T11:53:00+00:00"
+  },
+  {
+   "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+   "link": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+   "source": "The Register",
+   "tag": "Cloud",
+   "date": "2026-12-31T09:15:00+00:00"
+  },
+  {
+   "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
    "link": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
    "tag": "AI",
@@ -38,7 +102,7 @@
    "date": "2026-12-30T17:05:00+00:00"
   },
   {
-   "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+   "title": "Uber Migrates its Huge Data Lake to the Cloud without Halting Production",
    "link": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "source": "InfoQ",
    "tag": "Cloud",
@@ -87,13 +151,6 @@
    "date": "2026-12-29T15:45:00+00:00"
   },
   {
-   "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-   "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-   "source": "TechCrunch",
-   "tag": "Enterprise systems",
-   "date": "2026-12-29T15:00:00+00:00"
-  },
-  {
    "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
    "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
    "source": "The Register",
@@ -101,25 +158,11 @@
    "date": "2026-12-29T14:47:00+00:00"
   },
   {
-   "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
-   "link": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "Enterprise systems",
-   "date": "2026-12-29T11:00:00+00:00"
-  },
-  {
    "title": "Four predictions for cybersecurity in 2027",
    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
    "source": "MIT Tech Review",
    "tag": "Cyber",
    "date": "2026-12-29T10:00:00+00:00"
-  },
-  {
-   "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
-   "link": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-29T06:03:00+00:00"
   },
   {
    "title": "Inside the AI data pipeline: the overlooked privacy risks that emerge before a model ever answers",
@@ -134,34 +177,6 @@
    "source": "The Register",
    "tag": "Cloud",
    "date": "2026-12-29T01:28:51+00:00"
-  },
-  {
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "source": "TechCrunch",
-   "tag": "Cyber",
-   "date": "2026-12-28T22:30:28+00:00"
-  },
-  {
-   "title": "Can a word-guessing game keep AI under control?",
-   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-28T21:27:00+00:00"
-  },
-  {
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-28T20:33:01+00:00"
-  },
-  {
-   "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-   "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-28T19:00:00+00:00"
   },
   {
    "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
@@ -183,13 +198,6 @@
    "source": "The Register",
    "tag": "Enterprise systems",
    "date": "2026-12-28T11:42:00+00:00"
-  },
-  {
-   "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
-   "link": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-28T11:39:00+00:00"
   },
   {
    "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
@@ -297,53 +305,11 @@
    "date": "2026-12-22T18:23:15+00:00"
   },
   {
-   "title": "Memory-centric design helps AI data centers work smarter, not harder",
-   "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-22T16:00:00+00:00"
-  },
-  {
-   "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-   "link": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-22T15:00:00+00:00"
-  },
-  {
-   "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-   "source": "The Register",
-   "tag": "AI",
-   "date": "2026-12-22T13:30:00+00:00"
-  },
-  {
    "title": "How AI shaped retailer operations, customer relationships in 2026",
    "link": "https://www.ciodive.com/news/ai-shaped-retailer-operations-customer-relationships-2026/886478/",
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
-   "link": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-22T07:30:00+00:00"
-  },
-  {
-   "title": "Enterprises find technical debt lurking in AI-generated code",
-   "link": "https://www.ciodive.com/news/technical-debt-ai-generated-code/886497/",
-   "source": "CIO Dive",
-   "tag": "Enterprise systems",
-   "date": "2026-12-21T20:23:00+00:00"
-  },
-  {
-   "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
-   "link": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
-   "source": "SAP News",
-   "tag": "Enterprise systems",
-   "date": "2026-12-21T11:15:00+00:00"
   }
  ]
 }
