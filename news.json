@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T08:39:01.643688+00:00",
- "count": 43,
+ "generated_at": "2027-01-02T07:58:34.956728+00:00",
+ "count": 38,
  "tags": [
   "AI",
   "Cloud",
@@ -10,6 +10,27 @@
   "India"
  ],
  "items": [
+  {
+   "title": "India&#039;s data centre boom faces an AI cooling challenge as rack power and water demands rise",
+   "link": "https://cio.economictimes.indiatimes.com/news/data-center/indias-data-centre-boom-faces-an-ai-cooling-challenge-as-rack-power-and-water-demands-rise/137237575",
+   "source": "ET CIO",
+   "tag": "AI",
+   "date": "2027-01-02T02:34:37+00:00"
+  },
+  {
+   "title": "Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
+   "link": "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "tag": "AI",
+   "date": "2027-01-01T11:00:00+00:00"
+  },
+  {
+   "title": "The rise of the alt AI accelerators",
+   "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+   "source": "The Register",
+   "tag": "AI",
+   "date": "2027-01-01T09:14:00+00:00"
+  },
   {
    "title": "Preventive data center maintenance can cut outages, energy use and emissions in India",
    "link": "https://cio.economictimes.indiatimes.com/news/data-center/preventive-data-center-maintenance-can-cut-outages-energy-use-and-emissions-in-india/137214355",
@@ -130,13 +151,6 @@
    "date": "2026-12-29T23:24:30+00:00"
   },
   {
-   "title": "QCon AI New York 2026: The Future of the Engineering Org",
-   "link": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "tag": "AI",
-   "date": "2026-12-29T18:06:00+00:00"
-  },
-  {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "source": "TechCrunch",
@@ -144,25 +158,11 @@
    "date": "2026-12-29T16:05:00+00:00"
   },
   {
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "source": "TechCrunch",
-   "tag": "AI",
-   "date": "2026-12-29T15:45:00+00:00"
-  },
-  {
    "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
    "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
    "source": "The Register",
    "tag": "AI",
    "date": "2026-12-29T14:47:00+00:00"
-  },
-  {
-   "title": "Four predictions for cybersecurity in 2027",
-   "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-   "source": "MIT Tech Review",
-   "tag": "Cyber",
-   "date": "2026-12-29T10:00:00+00:00"
   },
   {
    "title": "Inside the AI data pipeline: the overlooked privacy risks that emerge before a model ever answers",
@@ -235,13 +235,6 @@
    "date": "2026-12-26T02:36:15+00:00"
   },
   {
-   "title": "Five AI shifts set to reshape the energy sector in 2027, from governance to cyber defense",
-   "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/five-ai-shifts-set-to-reshape-the-energy-sector-in-2027-from-governance-to-cyber-defense/137052011",
-   "source": "ET CIO",
-   "tag": "AI",
-   "date": "2026-12-26T02:31:00+00:00"
-  },
-  {
    "title": "APIs: The technology layer that defined enterprise transformation in 2026",
    "link": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/apis-the-technology-layer-that-defined-enterprise-transformation-in-2026/137051983",
    "source": "ET CIO",
@@ -263,13 +256,6 @@
    "date": "2026-12-24T12:39:00+00:00"
   },
   {
-   "title": "AI is giving people an extreme case of future shock",
-   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "source": "MIT Tech Review",
-   "tag": "AI",
-   "date": "2026-12-24T10:00:00+00:00"
-  },
-  {
    "title": "Developers share 3 ways to keep your AI agents from going rogue",
    "link": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
    "source": "The Register",
@@ -289,27 +275,6 @@
    "source": "CIO Dive",
    "tag": "AI",
    "date": "2026-12-23T12:00:00+00:00"
-  },
-  {
-   "title": "SAP sets out to boost AI capabilities with Pigment acquisition",
-   "link": "https://www.ciodive.com/news/sap-aims-aquire-pigment/886633/",
-   "source": "CIO Dive",
-   "tag": "Enterprise systems",
-   "date": "2026-12-22T20:01:46+00:00"
-  },
-  {
-   "title": "AI ruled tech investments for financial services firms in 2026",
-   "link": "https://www.ciodive.com/news/ai-ruled-tech-investments-financial-services-firms-2026/886604/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-22T18:23:15+00:00"
-  },
-  {
-   "title": "How AI shaped retailer operations, customer relationships in 2026",
-   "link": "https://www.ciodive.com/news/ai-shaped-retailer-operations-customer-relationships-2026/886478/",
-   "source": "CIO Dive",
-   "tag": "AI",
-   "date": "2026-12-22T12:00:00+00:00"
   }
  ]
 }
